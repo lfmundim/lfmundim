@@ -1,8 +1,8 @@
 # Lucas Mundim
 
-**Senior Software Engineer · Backend systems · Cloud architecture · AI-assisted engineering**
+**Senior Full-Stack Software Engineer · Backend & cloud focus · AI-assisted engineering**
 
-I've been building software since 2015, with C# and .NET at the center of my career. I work on APIs, distributed systems, and cloud-native applications, and I enjoy building tools that make developers' lives easier.
+I've been building software since 2015, with C# and .NET at the center of my career. My core expertise is in APIs, distributed systems, and cloud-native applications, but I also build end-to-end software across the frontend and backend. AI-assisted engineering makes it easier to work across stacks without compromising the fundamentals. I especially enjoy building tools that make developers' lives easier.
 
 I believe the value of an engineer is in the decisions behind the code: understanding the problem, designing the right solution, and making it reliable and maintainable. AI changes how we write software, but those fundamentals still matter.
 
@@ -10,7 +10,8 @@ I believe the value of an engineer is in the decisions behind the code: understa
 
 | Area | Technologies and practices |
 | --- | --- |
-| Backend | C#, .NET Framework through .NET 10, ASP.NET Core, Python, FastAPI, Java |
+| Backend | C#, .NET Framework through .NET 10, ASP.NET Core, Python, FastAPI, Java, Node.js |
+| Frontend | TypeScript, JavaScript, Angular |
 | Cloud & distributed systems | Azure Functions, Service Bus, AKS, event-driven architecture, asynchronous processing |
 | Data | SQL Server, Cosmos DB, Azure Table Storage, MongoDB, MySQL |
 | Engineering | API design, automated testing, observability, Docker, Kubernetes, CI/CD |
